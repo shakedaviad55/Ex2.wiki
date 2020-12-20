@@ -1,5 +1,6 @@
 ----------------------------------------
 # :open_file_folder: *api Package:*
+*This package represents the server-side's algorithms and data structures.*
 ----------------------------------------
 
 ## :large_blue_diamond: *Node Class:*
