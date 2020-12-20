@@ -1,5 +1,6 @@
 ----------------------------------------
 # :open_file_folder: *gameClient Package:*
+*This package represents the client-side's visualization (GUI), algorithms and data structures of the game.*
 ----------------------------------------
 ## :large_blue_diamond: *Agent Class:*
 ### This class represents an Agent in the game.
